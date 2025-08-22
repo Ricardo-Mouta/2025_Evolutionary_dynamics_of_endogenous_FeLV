@@ -1,0 +1,287 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: 24.07.01_arv_completo_refs_nrec.fasta
+Type of analysis: ModelFinder + tree reconstruction
+Random seed number: 187229
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 51 sequences with 8685 nucleotide sites
+Number of constant sites: 414 (= 4.76684% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 414 (= 4.76684% of all sites)
+Number of parsimony informative sites: 6988
+Number of distinct site patterns: 8388
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+F+R3
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+TPM2u+F+R3      -105945.810  212107.621 +    0.139  212110.366 +    0.148  212871.111 +    0.955
+TIM2+F+R3       -105944.356  212106.712 +    0.219  212109.509 +    0.228  212877.271 -   0.0439
+TVM+F+R3        -105943.716  212107.432 +    0.153  212110.281 +    0.155  212885.061 - 0.000893
+GTR+F+R3        -105942.223  212106.447 +     0.25  212109.347 +    0.247  212891.145 - 4.26e-05
+GTR+F+I+R3      -105943.354  212110.708 -   0.0297  212113.661 -   0.0285  212902.476 - 1.48e-07
+GTR+F+R4        -105940.590  212107.180 +    0.174  212110.186 +    0.162  212906.016 - 2.51e-08
+GTR+F+I+R4      -105941.191  212110.382 -    0.035  212113.441 -   0.0319  212916.288 - 1.48e-10
+HKY+F+R3        -105974.514  212163.029 - 1.29e-13  212165.723 - 1.41e-13  212919.449 - 3.04e-11
+K3Pu+F+R3       -105972.129  212160.258 - 5.17e-13  212163.003 - 5.51e-13  212923.748 - 3.55e-12
+TPM3u+F+R3      -105972.176  212160.352 - 4.93e-13  212163.098 - 5.25e-13  212923.842 - 3.38e-12
+TN+F+R3         -105972.671  212161.342 - 3.01e-13  212164.088 -  3.2e-13  212924.832 - 2.06e-12
+TIM+F+R3        -105970.677  212159.355 - 8.12e-13  212162.151 - 8.43e-13  212929.914 - 1.63e-13
+TIM3+F+R3       -105970.905  212159.810 - 6.47e-13  212162.607 - 6.72e-13  212930.369 - 1.29e-13
+GTR+F+I+R2      -105968.607  212157.214 - 2.37e-12  212160.062 -  2.4e-12  212934.843 - 1.38e-14
+GTR+F+G4        -105985.192  212186.384 -  1.1e-18  212189.129 - 1.17e-18  212949.874 - 7.53e-18
+GTR+F+I+G4      -105985.942  212189.883 - 1.91e-19  212192.680 - 1.98e-19  212960.442 - 3.82e-20
+GTR+F+R2        -105989.040  212196.081 - 8.61e-21  212198.877 - 8.93e-21  212966.640 - 1.72e-21
+TVMe+R3         -106054.733  212323.465 - 1.88e-48  212326.160 - 2.05e-48  213079.886 - 4.42e-46
+SYM+R3          -106050.684  212317.368 - 3.96e-47  212320.113 - 4.22e-47  213080.858 - 2.72e-46
+TPM2+R3         -106091.310  212392.621 - 1.81e-63  212395.215 - 2.07e-63  213134.903 - 4.99e-58
+TIM2e+R3        -106087.298  212386.597 - 3.67e-62  212389.241 - 4.11e-62  213135.948 - 2.96e-58
+TPM3+R3         -106130.270  212470.539 - 2.17e-80  212473.134 - 2.49e-80  213212.821 - 6.01e-75
+TIM3e+R3        -106126.504  212465.007 - 3.45e-79  212467.652 - 3.87e-79  213214.359 - 2.78e-75
+K3P+R3          -106160.276  212530.552 - 2.02e-93  212533.147 - 2.32e-93  213272.834 - 5.58e-88
+TIMe+R3         -106156.296  212524.592 - 3.98e-92  212527.236 - 4.45e-92  213273.943 - 3.21e-88
+K2P+R3          -106166.727  212541.455 - 8.66e-96  212544.000 - 1.02e-95  213276.668 - 8.21e-89
+TNe+R3          -106162.335  212534.671 - 2.58e-94  212537.265 - 2.96e-94  213276.953 - 7.12e-89
+GTR+F+I         -106559.819  213335.638 - 3.04e-268  213338.384 - 3.24e-268  214099.128 - 2.09e-267
+GTR+F           -106688.917  213591.833 - 9.88e-324  213594.528 - 4.94e-324  214348.254 - 1.67e-321
+F81+F+R3        -109104.537  218421.073 -        0  218423.718 -        0  219170.425 -        0
+JC+R3           -109213.938  218633.875 -        0  218636.372 -        0  219362.018 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: TPM2u+F+R3
+
+Rate parameter R:
+
+  A-C: 1.3174
+  A-G: 4.7468
+  A-T: 1.3174
+  C-G: 1.0000
+  C-T: 4.7468
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2767
+  pi(C) = 0.2733
+  pi(G) = 0.2307
+  pi(T) = 0.2193
+
+Rate matrix Q:
+
+  A   -0.9901    0.2044    0.6216     0.164
+  C     0.207    -0.929     0.131     0.591
+  G    0.7457    0.1551    -1.025    0.1245
+  T     0.207    0.7364     0.131    -1.074
+
+Model of rate heterogeneity: FreeRate with 3 categories
+Site proportion and rates:  (0.2396,0.2993) (0.5788,0.7826) (0.1816,2.618)
+
+ Category  Relative_rate  Proportion
+  1         0.2993         0.2396
+  2         0.7826         0.5788
+  3         2.618          0.1816
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -105945.2855 (s.e. 462.2786)
+Unconstrained log-likelihood (without tree): -78269.0259
+Number of free parameters (#branches + #model parameters): 108
+Akaike information criterion (AIC) score: 212106.5709
+Corrected Akaike information criterion (AICc) score: 212109.3163
+Bayesian information criterion (BIC) score: 212870.0610
+
+Total tree length (sum of branch lengths): 9.0727
+Sum of internal branch lengths: 3.0950 (34.1138% of tree length)
+
+WARNING: 12 near-zero internal branches (<0.0001) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'CM028204.1_GGAG_Fca_Pb1.1' is drawn at root
+
++**CM028204.1_GGAG_Fca_Pb1.1
+|
++**NC_058374.1_GGAG_Fca126
+|
+|           +--CM063700.1_CTCT_FniSNNU
+|        +--|
+|        |  |  +--CM063704.1_CTGT_FniSNNU
+|        |  +--|
+|        |     +--CM063687.1_CAGG_FniSNNU
+|     +--|
+|     |  |           +--CM001382.3_ATGG_Fca_9.2
+|     |  |        +--|
+|     |  |        |  +--CM028202.1_ATGG_Fca_Pb1.1
+|     |  |     +--|
+|     |  |     |  +--NC_058372.1_ATGG_Fca126
+|     |  |  +--|
+|     |  |  |  +--CM063688.1_ATAA_FniSNNU
+|     |  +--|
+|     |     |                                             +----------NC_001867.1_|Walleye_dermal_sarcoma_virus
+|     |     |                                     +-------|
+|     |     |                                     |       +-------------NC_001494.1_|Jaagsiekte_sheep_retrovirus_Betaretrovirus
+|     |     |                 +-------------------|
+|     |     |                 |                   |      +-------------NC_039242.1_|Feline_foamy_virus_Spumaretrovirinae
+|     |     |                 |                   +------|
+|     |     |                 |                          +------------NC_001482.1_|Feline_immunodeficiency_virus_Lentivirus
+|     |     |              +--|
+|     |     |              |  +--------------------------NC_015116.1_|Avian_leukemia_virus_alpharetrovirus
+|     |     |          +---|
+|     |     |          |   +------------------------------NC_011800.1_|Human_T-lymphotropic_virus_4_Deltaretrovirus
+|     |     |       +--|
+|     |     |       |  |          +--NC_001885.3_|Gibbon_ape_leukemia_virus
+|     |     |       |  |  +-------|
+|     |     |       |  |  |       +--NC_039228.1_|Koala_retrovirus
+|     |     |       |  +--|
+|     |     |       |     +------------NC_009889.1_|RD114_retrovirus
+|     |     |  +----|
+|     |     |  |    |     +--NC_001362.1_|Friend_murine_leukemia_virus
+|     |     |  |    +-----|
+|     |     |  |          |  +--NC_001501.1_|Moloney_murine_leukemia_virus
+|     |     |  |          +--|
+|     |     |  |             +--NC_001502.1_|Moloney_murine_sarcoma_virus
+|     |     +--|
+|     |        |        +--NC_001940.1_|Feline_leukemia_virus
+|     |        |     +--|
+|     |        |     |  |  +--MH116005.1_|Feline_leukemia_virus_Fca2018
+|     |        |     |  +--|
+|     |        |     |     |  +--MF681664.1_|Feline_leukemia_virus_Fca2011
+|     |        |     |     +--|
+|     |        |     |        |  +--MF681665.1_|Feline_leukemia_virus_Pco2010
+|     |        |     |        +--|
+|     |        |     |           +--MF681666.1_|Feline_leukemia_virus_Pco2012
+|     |        |  +--|
+|     |        |  |  +--OR682571.1_|Feline_leukemia_virus_Lynx2020
+|     |        +--|
+|     |           +--LC765227.1_|Feline_leukemia_virus
+|  +--|
+|  |  +--CM028204.1_CTCT_Fca_Pb1.1
++--|
+   |           +--CM034425.1_ACCT_Fchv1.0
+   |        +--|
+   |        |  |                       +--CM034429.1_CAGG_Fchv1.0
+   |        |  |                    +--|
+   |        |  |                    |  +--CM034419.1_ATCA_Fchv1.0
+   |        |  |                 +**|
+   |        |  |                 |  +**CM034423.1_CCAG1_Fchv1.0
+   |        |  |              +**|
+   |        |  |              |  +**JAGKTF010000021.1_TCCT
+   |        |  |           +**|
+   |        |  |           |  |        +--CM034424.1_CCAT_Fchv1.0
+   |        |  |           |  |     +--|
+   |        |  |           |  |     |  +--CM034418.1_AAAG_Fchv1.0
+   |        |  |           |  |  +**|
+   |        |  |           |  |  |  |  +**CM034418.1_GGTG_Fchv1.0
+   |        |  |           |  |  |  +**|
+   |        |  |           |  |  |     +--CM034417.1_CTGT_Fchv1.0
+   |        |  |           |  +**|
+   |        |  |           |     |  +**CM034421.1_CTCT_Fchv1.0
+   |        |  |           |     +**|
+   |        |  |           |        +--CM034419.1_CTGG_Fchv1.0
+   |        |  |        +--|
+   |        |  |        |  +--CM034433.1_ACGT_Fchv1.0
+   |        |  |     +--|
+   |        |  |     |  +**CM034422.1_AGAT_Fchv1.0
+   |        |  |  +**|
+   |        |  |  |  |     +**CM034418.1_CTGT_Fchv1.0
+   |        |  |  |  |  +**|
+   |        |  |  |  |  |  |  +**CM034433.1_ATTC_Fchv1.0
+   |        |  |  |  |  |  +--|
+   |        |  |  |  |  |     +--CM034429.1_GAAT_Fchv1.0
+   |        |  |  |  +**|
+   |        |  |  |     +**CM034421.1_ATCT_Fchv1.0
+   |        |  +**|
+   |        |     +**CM034425.1_AAAG_Fchv1.0
+   |     +--|
+   |     |  +--NC_058372.1_ACAG_Fca126
+   |  +--|
+   |  |  +**CM028203.1_GTTT_Fca_Pb1.1
+   +**|
+      |  +--NC_058374.1_CTGT_Fca126
+      +--|
+         +--CM028210.1_ATAC_Fca_Pb1.1
+
+Tree in newick format:
+
+(CM028204.1_GGAG_Fca_Pb1.1:0.0000014857,NC_058374.1_GGAG_Fca126:0.0000014857,((((CM063700.1_CTCT_FniSNNU:0.0048606124,(CM063704.1_CTGT_FniSNNU:0.0012055427,CM063687.1_CAGG_FniSNNU:0.0020928297):0.0043925332):0.0009224851,((((CM001382.3_ATGG_Fca_9.2:0.0033066116,CM028202.1_ATGG_Fca_Pb1.1:0.0017405071):0.0004072357,NC_058372.1_ATGG_Fca126:0.0023931452):0.0036131547,CM063688.1_ATAA_FniSNNU:0.0111421518):0.0101332011,(((((((NC_001867.1_|Walleye_dermal_sarcoma_virus:0.4846939894,NC_001494.1_|Jaagsiekte_sheep_retrovirus_Betaretrovirus:0.6147023133):0.3532544578,(NC_039242.1_|Feline_foamy_virus_Spumaretrovirinae:0.6167726517,NC_001482.1_|Feline_immunodeficiency_virus_Lentivirus:0.5720795355):0.3259086269):0.8654930217,NC_015116.1_|Avian_leukemia_virus_alpharetrovirus:1.1599378193):0.1370159277,NC_011800.1_|Human_T-lymphotropic_virus_4_Deltaretrovirus:1.3469692313):0.1928282599,((NC_001885.3_|Gibbon_ape_leukemia_virus:0.1170839628,NC_039228.1_|Koala_retrovirus:0.1535348464):0.3398096975,NC_009889.1_|RD114_retrovirus:0.5594555367):0.0744742106):0.0838003398,(NC_001362.1_|Friend_murine_leukemia_virus:0.0705556607,(NC_001501.1_|Moloney_murine_leukemia_virus:0.0088748266,NC_001502.1_|Moloney_murine_sarcoma_virus:0.1375061980):0.0655560559):0.2612016803):0.2277193222,(((NC_001940.1_|Feline_leukemia_virus:0.0291009554,(MH116005.1_|Feline_leukemia_virus_Fca2018:0.0068716048,(MF681664.1_|Feline_leukemia_virus_Fca2011:0.0074621578,(MF681665.1_|Feline_leukemia_virus_Pco2010:0.0002368785,MF681666.1_|Feline_leukemia_virus_Pco2012:0.0008594052):0.0095053773):0.0030193261):0.0128565072):0.0080482715,OR682571.1_|Feline_leukemia_virus_Lynx2020:0.0243631695):0.0208535966,LC765227.1_|Feline_leukemia_virus:0.0316319708):0.0341071013):0.0500147757):0.0034560322):0.0030561500,CM028204.1_CTCT_Fca_Pb1.1:0.0021641360):0.0007795944,((((CM034425.1_ACCT_Fchv1.0:0.0001159469,((((((((CM034429.1_CAGG_Fchv1.0:0.0004629217,CM034419.1_ATCA_Fchv1.0:0.0001424936):0.0001158749,CM034423.1_CCAG1_Fchv1.0:0.0000014857):0.0000014857,JAGKTF010000021.1_TCCT:0.0000014857):0.0000014857,(((CM034424.1_CCAT_Fchv1.0:0.0011219711,CM034418.1_AAAG_Fchv1.0:0.0001402363):0.0001352818,(CM034418.1_GGTG_Fchv1.0:0.0000014857,CM034417.1_CTGT_Fchv1.0:0.0004420911):0.0000014857):0.0000014857,(CM034421.1_CTCT_Fchv1.0:0.0000014857,CM034419.1_CTGG_Fchv1.0:0.0001402704):0.0000014857):0.0000014857):0.0000014857,CM034433.1_ACGT_Fchv1.0:0.0003518627):0.0002303565,CM034422.1_AGAT_Fchv1.0:0.0000014857):0.0001159467,((CM034418.1_CTGT_Fchv1.0:0.0000958974,(CM034433.1_ATTC_Fchv1.0:0.0000014857,CM034429.1_GAAT_Fchv1.0:0.0001469310):0.0005618474):0.0000014857,CM034421.1_ATCT_Fchv1.0:0.0000014857):0.0000183957):0.0000014857,CM034425.1_AAAG_Fchv1.0:0.0000014857):0.0000014857):0.0001159181,NC_058372.1_ACAG_Fca126:0.0003470314):0.0004628042,CM028203.1_GTTT_Fca_Pb1.1:0.0000014857):0.0001159644,(NC_058374.1_CTGT_Fca126:0.0016143594,CM028210.1_ATAC_Fca_Pb1.1:0.0009285921):0.0001221907):0.0000014857):0.0008098060);
+
+
+USER TREES
+----------
+
+See AU_test2.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH       c-ELW       p-AU
+-------------------------------------------------------------------------
+  1 -107828.7455  1890.9       0 -      0 -      0 -         0 - 4.45e-51 - 
+  2 -107119.0755  1181.2       0 -      0 -      0 -         0 - 7.72e-14 - 
+  3 -109102.3717  3164.5       0 -      0 -      0 -         0 - 7.72e-56 - 
+  4 -105937.8684       0       1 +      1 +      1 +         1 +        1 + 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t AU_test2.treefile -m "TPM2u{1.31743,4.74676}+F{0.276726,0.273271,0.230682,0.219321}+R3{0.239616,0.29928,0.578788,0.782555,0.181596,2.61765}" --length 8685
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s 24.07.01_arv_completo_refs_nrec.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s 24.07.01_arv_completo_refs_nrec.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jul 18 16:16:50 2025
+Total CPU time used: 97.7 seconds (0h:1m:37s)
+Total wall-clock time used: 107 seconds (0h:1m:46s)
+

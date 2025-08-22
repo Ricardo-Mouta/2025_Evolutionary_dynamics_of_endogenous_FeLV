@@ -1,0 +1,258 @@
+#NEXUS
+begin taxa;
+	dimensions ntax=156;
+	taxlabels
+	'CM066677.1_148444344-148448721_Otocolobus_manul_Tater_B1'[&Color="Otocolobus_manul",Species="Otocolobus_manul"]
+	'CM066680.1_2164573-2168950_Otocolobus_manul_Tater_B4'[&Color="Otocolobus_manul",Species="Otocolobus_manul"]
+	'CM066682.1_68796036-68800413_Otocolobus_manul_Tater_C2'[&Color="Otocolobus_manul",Species="Otocolobus_manul"]
+	'CM066685.1_19171012-19175141_Otocolobus_manul_Tater_D3'[&Color="Otocolobus_manul",Species="Otocolobus_manul"]
+	'CM066685.1_7704989-7709366_Otocolobus_manul_Tater_D3'[&Color="Otocolobus_manul",Species="Otocolobus_manul"]
+	'CM066688.1_38569119-38573496_Otocolobus_manul_Tater_E2'[&Color="Otocolobus_manul",Species="Otocolobus_manul"]
+	'CM066691.1_28155795-28160129_Otocolobus_manul_Tater_F2'[&Color="Otocolobus_manul",Species="Otocolobus_manul"]
+	'JACGTZ010000190.1_976766-981143_Caracal_caracal_Chip_ID_208007098900738_scaffold189'[&Color="Caracal_caracal",Species="Caracal_caracal"]
+	'JACGTZ010000255.1_9549457-9553831_Caracal_caracal_Chip_ID_208007098900738_scaffold254'[&Color="Caracal_caracal",Species="Caracal_caracal"]
+	'JACGTZ010000971.1_433984-438361_Caracal_caracal_Chip_ID_208007098900738_scaffold970'[&Color="Caracal_caracal",Species="Caracal_caracal"]
+	'JACGTZ010001576.1_201797-206174_Caracal_caracal_Chip_ID_208007098900738_scaffold1575'[&Color="Caracal_caracal",Species="Caracal_caracal"]
+	'JACGTZ010002067.1_38490-42635_Caracal_caracal_Chip_ID_208007098900738_scaffold2066'[&Color="Caracal_caracal",Species="Caracal_caracal"]
+	'JAQHUJ010000022.1_92480-96838_Otocolobus_manul_Tater_scaffold22'[&Color="Otocolobus_manul",Species="Otocolobus_manul"]
+	'LC765227.1_|Feline_leukemia_virus'[&Color="REF",Species="FeLV_Gamma"]
+	'MF681664.1_|Feline_leukemia_virus_Fca2011'[&Color="REF",Species="FeLV_Gamma"]
+	'MF681665.1_|Feline_leukemia_virus_Pco2010'[&Color="REF",Species="FeLV_Gamma"]
+	'MF681666.1_|Feline_leukemia_virus_Pco2012'[&Color="REF",Species="FeLV_Gamma"]
+	'MH116005.1_|Feline_leukemia_virus_Fca2018'[&Color="REF",Species="FeLV_Gamma"]
+	'NC_001362.1_|Friend_murine_leukemia_virus'[&Color="REF",Species="FMLV_Gamma"]
+	'NC_001482.1_|Feline_immunodeficiency_virus_Lentivirus'[&Color="REF",Species="FIV_Lenti"]
+	'NC_001494.1_|Jaagsiekte_sheep_retrovirus_Betaretrovirus'[&Color="REF",Species="JSRV_Beta"]
+	'NC_001501.1_|Moloney_murine_leukemia_virus'[&Color="REF",Species="MMLV_Gamma"]
+	'NC_001502.1_|Moloney_murine_sarcoma_virus'[&Color="REF",Species="MMSV_Gamma"]
+	'NC_001867.1_|Walleye_dermal_sarcoma_virus'[&Color="REF",Species="WDSV_Epsilon"]
+	'NC_001885.3_|Gibbon_ape_leukemia_virus'[&Color="REF",Species="GaLV_Gamma"]
+	'NC_001940.1_|Feline_leukemia_virus'[&Color="REF",Species="FeLV_Gamma"]
+	'NC_009889.1_|RD114_retrovirus'[&Color="REF",Species="RD114_Gamma"]
+	'NC_011800.1_|Human_T-lymphotropic_virus_4_Deltaretrovirus'[&Color="REF",Species="HTLV4_Delta"]
+	'NC_015116.1_|Avian_leukemia_virus_alpharetrovirus'[&Color="REF",Species="ASLV_Alpha"]
+	'NC_039228.1_|Koala_retrovirus'[&Color="REF",Species="KoRV_Gamma"]
+	'NC_039242.1_|Feline_foamy_virus_Spumaretrovirinae'[&Color="REF",Species="FFV_Spuma"]
+	'NC_044307.1_134192269-134196646_Lynx_canadensis_LIC74_B2'[&Color="Lynx_canadensis",Species="Lynx_canadensis"]
+	'NC_044307.1_69602477-69606854_Lynx_canadensis_LIC74_B2'[&Color="Lynx_canadensis",Species="Lynx_canadensis"]
+	'NC_044314.2_75067542-75071919_Lynx_canadensis_LIC74_D3'[&Color="Lynx_canadensis",Species="Lynx_canadensis"]
+	'NC_044314.2_86240077-86244454_Lynx_canadensis_LIC74_D3'[&Color="Lynx_canadensis",Species="Lynx_canadensis"]
+	'NC_044315.2_124374-128571_Lynx_canadensis_LIC74_D4'[&Color="Lynx_canadensis",Species="Lynx_canadensis"]
+	'NC_044320.2_55997043-56001420_Lynx_canadensis_LIC74_F2'[&Color="Lynx_canadensis",Species="Lynx_canadensis"]
+	'NC_056660.1_93068109-93072486_Panthera_tigris_Pti1_A1'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056661.1_47177809-47182184_Panthera_tigris_Pti1_A2'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056661.1_89239061-89243438_Panthera_tigris_Pti1_A2'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056663.1_11026793-11030988_Panthera_tigris_Pti1_B1'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056663.1_37073299-37077675_Panthera_tigris_Pti1_B1'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056665.1_23275677-23280051_Panthera_tigris_Pti1_B3'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056665.1_60188614-60192987_Panthera_tigris_Pti1_B3'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056666.1_2145636-2149993_Panthera_tigris_Pti1_B4'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056666.1_33060380-33064756_Panthera_tigris_Pti1_B4'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056666.1_53018293-53022670_Panthera_tigris_Pti1_B4'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056667.1_106240950-106245256_Panthera_tigris_Pti1_C1'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056667.1_106266142-106270451_Panthera_tigris_Pti1_C1'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056667.1_179557810-179562185_Panthera_tigris_Pti1_C1'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056668.1_37902185-37906380_Panthera_tigris_Pti1_C2'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056668.1_38436574-38440951_Panthera_tigris_Pti1_C2'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056671.1_7550021-7554396_Panthera_tigris_Pti1_D3'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056672.1_31265187-31269382_Panthera_tigris_Pti1_D4'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056674.1_24169699-24174056_Panthera_tigris_Pti1_E2'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056674.1_24187287-24191644_Panthera_tigris_Pti1_E2'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056674.1_47097300-47101675_Panthera_tigris_Pti1_E2'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056674.1_5387748-5392125_Panthera_tigris_Pti1_E2'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056676.1_27549680-27554057_Panthera_tigris_Pti1_F2'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056676.1_33890658-33895035_Panthera_tigris_Pti1_F2'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_056677.1_77034905-77039099_Panthera_tigris_Pti1_X'[&Color="Panthera_tigris",Species="Panthera_tigris"]
+	'NC_057344.1_143356844-143361221_Prionailurus_bengalensis_Pbe53_B1'[&Color="Prionailurus_bengalensis",Species="Prionailurus_bengalensis"]
+	'NC_057350.1_92758994-92763371_Prionailurus_bengalensis_Pbe53_C2'[&Color="Prionailurus_bengalensis",Species="Prionailurus_bengalensis"]
+	'NC_057353.1_27405595-27409929_Prionailurus_bengalensis_Pbe53_F2'[&Color="Prionailurus_bengalensis",Species="Prionailurus_bengalensis"]
+	'NC_057356.1_7647204-7651581_Prionailurus_bengalensis_Pbe53_D3'[&Color="Prionailurus_bengalensis",Species="Prionailurus_bengalensis"]
+	'NC_057358.1_2158558-2162935_Prionailurus_bengalensis_Pbe53_B4'[&Color="Prionailurus_bengalensis",Species="Prionailurus_bengalensis"]
+	'NC_057361.1_68034228-68038603_Prionailurus_bengalensis_Pbe53_X'[&Color="Prionailurus_bengalensis",Species="Prionailurus_bengalensis"]
+	'NC_057361.1_78614909-78619286_Prionailurus_bengalensis_Pbe53_X'[&Color="Prionailurus_bengalensis",Species="Prionailurus_bengalensis"]
+	'NC_057361.1_84333573-84337950_Prionailurus_bengalensis_Pbe53_X'[&Color="Prionailurus_bengalensis",Species="Prionailurus_bengalensis"]
+	'NC_057361.1_84476093-84480470_Prionailurus_bengalensis_Pbe53_X'[&Color="Prionailurus_bengalensis",Species="Prionailurus_bengalensis"]
+	'NC_058368.1_88728379-88732756_Felis_catus_Fca126_A1'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058369.1_48972558-48976935_Felis_catus_Fca126_A2'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058369.1_491349-495729_Felis_catus_Fca126_A2'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058371.1_204341645-204346383_Felis_catus_Fca126_B1'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058372.1_29978314-29985943_Felis_catus_Fca126_B2'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058372.1_3163251-3170882_Felis_catus_Fca126_B2'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058374.1_1815966-1823595_Felis_catus_Fca126_B4'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058374.1_2564777-2569154_Felis_catus_Fca126_B4'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058374.1_83105339-83112969_Felis_catus_Fca126_B4'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058376.1_3289278-3293642_Felis_catus_Fca126_C2'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058376.1_91917025-91921402_Felis_catus_Fca126_C2'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058379.1_18942646-18946983_Felis_catus_Fca126_D3'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058380.1_113369-117746_Felis_catus_Fca126_D4'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058380.1_14541461-14549093_Felis_catus_Fca126_D4'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058381.1_60234303-60238667_Felis_catus_Fca126_E1'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058382.1_24287348-24291546_Felis_catus_Fca126_E2'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058385.1_27463413-27467749_Felis_catus_Fca126_F2'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058386.1_110921850-110926214_Felis_catus_Fca126_X'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058386.1_51979536-51983913_Felis_catus_Fca126_X'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058386.1_52062971-52067348_Felis_catus_Fca126_X'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058386.1_77529016-77533393_Felis_catus_Fca126_X'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_058386.1_83393500-83397858_Felis_catus_Fca126_X'[&Color="Felis_catus",Species="Felis_catus"]
+	'NC_059327.1_142668597-142672974_Leopardus_geoffroyi_Oge1_B1'[&Color="Leopardus_geoffroyi",Species="Leopardus_geoffroyi"]
+	'NC_059328.1_60356197-60360574_Leopardus_geoffroyi_Oge1_C1'[&Color="Leopardus_geoffroyi",Species="Leopardus_geoffroyi"]
+	'NC_059338.1_126490745-126495122_Leopardus_geoffroyi_Oge1_C3'[&Color="Leopardus_geoffroyi",Species="Leopardus_geoffroyi"]
+	'NC_059339.1_19041101-19045299_Leopardus_geoffroyi_Oge1_D3'[&Color="Leopardus_geoffroyi",Species="Leopardus_geoffroyi"]
+	'NC_059339.1_7751949-7756321_Leopardus_geoffroyi_Oge1_D3'[&Color="Leopardus_geoffroyi",Species="Leopardus_geoffroyi"]
+	'NC_059341.1_2105876-2110253_Leopardus_geoffroyi_Oge1_B4'[&Color="Leopardus_geoffroyi",Species="Leopardus_geoffroyi"]
+	'NC_059343.1_52136841-52141218_Leopardus_geoffroyi_Oge1_X'[&Color="Leopardus_geoffroyi",Species="Leopardus_geoffroyi"]
+	'NC_059343.1_52235740-52240117_Leopardus_geoffroyi_Oge1_X'[&Color="Leopardus_geoffroyi",Species="Leopardus_geoffroyi"]
+	'NC_059343.1_79435017-79439394_Leopardus_geoffroyi_Oge1_X'[&Color="Leopardus_geoffroyi",Species="Leopardus_geoffroyi"]
+	'NC_059343.1_84455596-84459977_Leopardus_geoffroyi_Oge1_X'[&Color="Leopardus_geoffroyi",Species="Leopardus_geoffroyi"]
+	'NC_069383.1_107257965-107262341_Acinonyx_jubatus_Ajub_Pintada_27869175_A2'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_069384.1_90712286-90716663_Acinonyx_jubatus_Ajub_Pintada_27869175_C2'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_069385.1_81693700-81698077_Acinonyx_jubatus_Ajub_Pintada_27869175_B2'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_069389.1_50517065-50521442_Acinonyx_jubatus_Ajub_Pintada_27869175_X'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_069389.1_50596946-50601323_Acinonyx_jubatus_Ajub_Pintada_27869175_X'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_069389.1_65193890-65198265_Acinonyx_jubatus_Ajub_Pintada_27869175_X'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_069389.1_75249298-75253675_Acinonyx_jubatus_Ajub_Pintada_27869175_X'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_069389.1_81015184-81019542_Acinonyx_jubatus_Ajub_Pintada_27869175_X'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_069390.1_20925710-20930087_Acinonyx_jubatus_Ajub_Pintada_27869175_D1'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_069392.1_18664462-18668839_Acinonyx_jubatus_Ajub_Pintada_27869175_D3'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_069392.1_7561092-7565469_Acinonyx_jubatus_Ajub_Pintada_27869175_D3'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_069394.1_55292438-55296785_Acinonyx_jubatus_Ajub_Pintada_27869175_F2'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_069396.1_37103966-37108140_Acinonyx_jubatus_Ajub_Pintada_27869175_E2'[&Color="Acinonyx_jubatus",Species="Acinonyx_jubatus"]
+	'NC_080782.1_136266572-136270949_Neofelis_nebulosa_mNeoNeb1_1'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080782.1_147005064-147009437_Neofelis_nebulosa_mNeoNeb1_1'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080782.1_33990856-33995233_Neofelis_nebulosa_mNeoNeb1_1'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080782.1_83928330-83932456_Neofelis_nebulosa_mNeoNeb1_1'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080783.1_114881446-114885823_Neofelis_nebulosa_mNeoNeb1_2'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080783.1_114885669-114889797_Neofelis_nebulosa_mNeoNeb1_2'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080783.1_114898827-114903204_Neofelis_nebulosa_mNeoNeb1_2'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080784.1_10219827-10224204_Neofelis_nebulosa_mNeoNeb1_3'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080785.1_121871194-121875565_Neofelis_nebulosa_mNeoNeb1_4'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080785.1_122474838-122479213_Neofelis_nebulosa_mNeoNeb1_4'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080785.1_64386852-64391224_Neofelis_nebulosa_mNeoNeb1_4'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080785.1_65312781-65317154_Neofelis_nebulosa_mNeoNeb1_4'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080785.1_79735510-79739834_Neofelis_nebulosa_mNeoNeb1_4'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080786.1_120692722-120697099_Neofelis_nebulosa_mNeoNeb1_5'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080786.1_121228514-121232711_Neofelis_nebulosa_mNeoNeb1_5'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080786.1_55223925-55228302_Neofelis_nebulosa_mNeoNeb1_5'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080789.1_109582581-109586957_Neofelis_nebulosa_mNeoNeb1_8'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080789.1_66933999-66938368_Neofelis_nebulosa_mNeoNeb1_8'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080789.1_88903809-88908186_Neofelis_nebulosa_mNeoNeb1_8'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080790.1_88187132-88191488_Neofelis_nebulosa_mNeoNeb1_9'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080792.1_88048890-88053267_Neofelis_nebulosa_mNeoNeb1_11'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080793.1_63947859-63952236_Neofelis_nebulosa_mNeoNeb1_12'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080795.1_33874363-33878740_Neofelis_nebulosa_mNeoNeb1_14'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080798.1_5549471-5553848_Neofelis_nebulosa_mNeoNeb1_17'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080800.1_58513112-58517488_Neofelis_nebulosa_mNeoNeb1_X'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NC_080800.1_77533591-77537785_Neofelis_nebulosa_mNeoNeb1_X'[&Color="Neofelis_nebulosa",Species="Neofelis_nebulosa"]
+	'NW_020339223.1_64075331-64079705_Puma_concolor_SC36_Marlon_unplaced_genomic_scaffold'[&Color="Puma_concolor",Species="Puma_concolor"]
+	'NW_020339445.1_81546416-81550789_Puma_concolor_SC36_Marlon_unplaced_genomic_scaffold'[&Color="Puma_concolor",Species="Puma_concolor"]
+	'NW_020339908.1_160695-164844_Puma_concolor_SC36_Marlon_unplaced_genomic_scaffold'[&Color="Puma_concolor",Species="Puma_concolor"]
+	'NW_020340053.1_22465297-22469674_Puma_concolor_SC36_Marlon_unplaced_genomic_scaffold'[&Color="Puma_concolor",Species="Puma_concolor"]
+	'NW_024412421.1_412126-416503_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi",Species="Puma_yagouaroundi"]
+	'NW_024412422.1_12955096-12959473_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi",Species="Puma_yagouaroundi"]
+	'NW_024412430.1_23259342-23263719_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi",Species="Puma_yagouaroundi"]
+	'NW_024412434.1_32285987-32290362_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi",Species="Puma_yagouaroundi"]
+	'NW_024418388.1_6729-10215_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi",Species="Puma_yagouaroundi"]
+	'NW_024418983.1_8815-13190_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi",Species="Puma_yagouaroundi"]
+	'NW_024420241.1_939258-943635_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi",Species="Puma_yagouaroundi"]
+	'NW_024421932.1_550-4907_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi",Species="Puma_yagouaroundi"]
+	'NW_024421990.1_550-4907_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi",Species="Puma_yagouaroundi"]
+	'NW_025091184.1_17625-22002_Prionailurus_bengalensis_Pbe53_unplaced_genomic_scaffold'[&Color="Prionailurus_bengalensis",Species="Prionailurus_bengalensis"]
+	'OR682571.1_|Feline_leukemia_virus_Lynx2020'[&Color="REF",Species="FeLV_Gamma"]
+;
+end;
+
+begin trees;
+	tree tree_1 = [&R] ('NC_058374.1_1815966-1823595_Felis_catus_Fca126_B4'[&Color="Felis_catus"]:0.001972,((((((((((((('NC_058374.1_83105339-83112969_Felis_catus_Fca126_B4'[&Color="Felis_catus"]:7.51E-4,'NC_058372.1_29978314-29985943_Felis_catus_Fca126_B2'[&Color="Felis_catus"]:1.0E-6)[&label="99.3/100"]:0.00604,'NC_058380.1_14541461-14549093_Felis_catus_Fca126_D4'[&Color="Felis_catus"]:0.004562)[&label="96.4/100"]:0.024605,'NC_058371.1_204341645-204346383_Felis_catus_Fca126_B1'[&Color="Felis_catus"]:0.033135)[&label="100/100"]:0.651514,(('NC_058381.1_60234303-60238667_Felis_catus_Fca126_E1'[&Color="Felis_catus"]:0.011137,'NC_058386.1_110921850-110926214_Felis_catus_Fca126_X'[&Color="Felis_catus"]:0.010837)[&label="100/100"]:0.05523,'NC_058376.1_3289278-3293642_Felis_catus_Fca126_C2'[&Color="Felis_catus"]:0.072576)[&label="100/100"]:0.454649)[&label="100/100"]:0.187572,((((((((('NC_058374.1_2564777-2569154_Felis_catus_Fca126_B4'[&Color="Felis_catus"]:0.012899,'CM066680.1_2164573-2168950_Otocolobus_manul_Tater_B4'[&Color="Otocolobus_manul"]:0.018321)[&label="96.8/100"]:0.003843,'NC_057358.1_2158558-2162935_Prionailurus_bengalensis_Pbe53_B4'[&Color="Prionailurus_bengalensis"]:0.024009)[&label="84.3/99"]:0.002049,'NC_059341.1_2105876-2110253_Leopardus_geoffroyi_Oge1_B4'[&Color="Leopardus_geoffroyi"]:0.024549)[&label="98.4/99"]:0.004199,((((((((('NC_058386.1_83393500-83397858_Felis_catus_Fca126_X'[&Color="Felis_catus"]:0.013546,('NC_057361.1_84333573-84337950_Prionailurus_bengalensis_Pbe53_X'[&Color="Prionailurus_bengalensis"]:1.0E-6,'NC_057361.1_84476093-84480470_Prionailurus_bengalensis_Pbe53_X'[&Color="Prionailurus_bengalensis"]:1.0E-6)[&label="99.7/100"]:0.006172)[&label="96.5/100"]:0.003197,'NC_059343.1_84455596-84459977_Leopardus_geoffroyi_Oge1_X'[&Color="Leopardus_geoffroyi"]:0.005345)[&label="100/100"]:0.028355,'JACGTZ010000971.1_433984-438361_Caracal_caracal_Chip_ID_208007098900738_scaffold970'[&Color="Caracal_caracal"]:0.027214)[&label="100/100"]:0.014235,('NC_044320.2_55997043-56001420_Lynx_canadensis_LIC74_F2'[&Color="Lynx_canadensis"]:0.011154,(('NW_024421932.1_550-4907_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi"]:3.95E-4,'NW_024421990.1_550-4907_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi"]:0.002434)[&label="100/100"]:0.006696,'NC_069394.1_55292438-55296785_Acinonyx_jubatus_Ajub_Pintada_27869175_F2'[&Color="Acinonyx_jubatus"]:0.004699)[&label="99.3/100"]:0.004887)[&label="99.1/100"]:0.006697)[&label="99/98"]:0.007698,('NC_080782.1_33990856-33995233_Neofelis_nebulosa_mNeoNeb1_1'[&Color="Neofelis_nebulosa"]:0.015967,(('NC_080782.1_83928330-83932456_Neofelis_nebulosa_mNeoNeb1_1'[&Color="Neofelis_nebulosa"]:0.02106,'NC_056666.1_53018293-53022670_Panthera_tigris_Pti1_B4'[&Color="Panthera_tigris"]:0.013689)[&label="91.2/96"]:0.002223,(('NW_025091184.1_17625-22002_Prionailurus_bengalensis_Pbe53_unplaced_genomic_scaffold'[&Color="Prionailurus_bengalensis"]:0.010105,'NW_024412430.1_23259342-23263719_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi"]:0.015465)[&label="100/100"]:0.014366,'NC_056668.1_38436574-38440951_Panthera_tigris_Pti1_C2'[&Color="Panthera_tigris"]:0.016538)[&label="60.1/82"]:0.001357)[&label="80.8/86"]:8.49E-4)[&label="38.8/94"]:9.91E-4)[&label="89.3/97"]:0.002512,(((('NC_044314.2_86240077-86244454_Lynx_canadensis_LIC74_D3'[&Color="Lynx_canadensis"]:0.008886,('NW_020340053.1_22465297-22469674_Puma_concolor_SC36_Marlon_unplaced_genomic_scaffold'[&Color="Puma_concolor"]:0.006853,'NW_024412422.1_12955096-12959473_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi"]:0.003666)[&label="97.6/100"]:0.003759)[&label="59.9/100"]:0.001829,'JACGTZ010000255.1_9549457-9553831_Caracal_caracal_Chip_ID_208007098900738_scaffold254'[&Color="Caracal_caracal"]:0.013111)[&label="93.7/100"]:0.00532,'NC_080792.1_88048890-88053267_Neofelis_nebulosa_mNeoNeb1_11'[&Color="Neofelis_nebulosa"]:0.019657)[&label="100/100"]:0.108012,(('NC_044307.1_69602477-69606854_Lynx_canadensis_LIC74_B2'[&Color="Lynx_canadensis"]:0.136557,'NC_056667.1_106266142-106270451_Panthera_tigris_Pti1_C1'[&Color="Panthera_tigris"]:0.192288)[&label="98.3/98"]:0.047597,'NC_059338.1_126490745-126495122_Leopardus_geoffroyi_Oge1_C3'[&Color="Leopardus_geoffroyi"]:0.169058)[&label="17.7/87"]:0.024877)[&label="99.9/94"]:0.027899)[&label="96.1/90"]:0.003873,(((('NC_056674.1_24169699-24174056_Panthera_tigris_Pti1_E2'[&Color="Panthera_tigris"]:0.014481,('CM066688.1_38569119-38573496_Otocolobus_manul_Tater_E2'[&Color="Otocolobus_manul"]:0.013964,'NC_069396.1_37103966-37108140_Acinonyx_jubatus_Ajub_Pintada_27869175_E2'[&Color="Acinonyx_jubatus"]:0.009028)[&label="100/100"]:0.007313)[&label="98.9/100"]:0.004529,'NC_056665.1_23275677-23280051_Panthera_tigris_Pti1_B3'[&Color="Panthera_tigris"]:0.018985)[&label="35.2/96"]:5.86E-4,'NC_080785.1_64386852-64391224_Neofelis_nebulosa_mNeoNeb1_4'[&Color="Neofelis_nebulosa"]:0.02319)[&label="27.3/93"]:0.001133,'NC_056661.1_89239061-89243438_Panthera_tigris_Pti1_A2'[&Color="Panthera_tigris"]:0.018747)[&label="61.5/94"]:0.00128)[&label="93.2/85"]:0.002339,'NC_080783.1_114898827-114903204_Neofelis_nebulosa_mNeoNeb1_2'[&Color="Neofelis_nebulosa"]:0.012492)[&label="84.7/82"]:0.002329,('NC_056672.1_31265187-31269382_Panthera_tigris_Pti1_D4'[&Color="Panthera_tigris"]:0.029513,'JACGTZ010000190.1_976766-981143_Caracal_caracal_Chip_ID_208007098900738_scaffold189'[&Color="Caracal_caracal"]:0.008178)[&label="84.2/84"]:0.002902)[&label="94.1/80"]:0.002358)[&label="96.5/79"]:0.002875,'NC_080784.1_10219827-10224204_Neofelis_nebulosa_mNeoNeb1_3'[&Color="Neofelis_nebulosa"]:0.022636)[&label="70.5/67"]:5.53E-4,((((((((('NC_058376.1_91917025-91921402_Felis_catus_Fca126_C2'[&Color="Felis_catus"]:0.010086,'NC_057350.1_92758994-92763371_Prionailurus_bengalensis_Pbe53_C2'[&Color="Prionailurus_bengalensis"]:0.010681)[&label="97.4/100"]:0.004665,'NC_080789.1_66933999-66938368_Neofelis_nebulosa_mNeoNeb1_8'[&Color="Neofelis_nebulosa"]:0.140549)[&label="16.1/98"]:7.98E-4,'NC_069384.1_90712286-90716663_Acinonyx_jubatus_Ajub_Pintada_27869175_C2'[&Color="Acinonyx_jubatus"]:0.014269)[&label="100/100"]:0.089396,(('NC_044314.2_75067542-75071919_Lynx_canadensis_LIC74_D3'[&Color="Lynx_canadensis"]:0.024592,'NC_056663.1_11026793-11030988_Panthera_tigris_Pti1_B1'[&Color="Panthera_tigris"]:0.016698)[&label="95.5/97"]:0.005513,'NC_056668.1_37902185-37906380_Panthera_tigris_Pti1_C2'[&Color="Panthera_tigris"]:0.020953)[&label="81.8/90"]:0.001801)[&label="92.2/89"]:0.002351,'NC_080800.1_58513112-58517488_Neofelis_nebulosa_mNeoNeb1_X'[&Color="Neofelis_nebulosa"]:0.015355)[&label="77/89"]:0.00204,('NC_056665.1_60188614-60192987_Panthera_tigris_Pti1_B3'[&Color="Panthera_tigris"]:0.018937,'NC_059328.1_60356197-60360574_Leopardus_geoffroyi_Oge1_C1'[&Color="Leopardus_geoffroyi"]:0.023435)[&label="88/100"]:0.004297)[&label="100/90"]:0.073212,'NC_044307.1_134192269-134196646_Lynx_canadensis_LIC74_B2'[&Color="Lynx_canadensis"]:0.08106)[&label="98.5/89"]:0.04366,('NC_058386.1_77529016-77533393_Felis_catus_Fca126_X'[&Color="Felis_catus"]:0.012047,('NC_069389.1_75249298-75253675_Acinonyx_jubatus_Ajub_Pintada_27869175_X'[&Color="Acinonyx_jubatus"]:0.008427,'NC_057361.1_78614909-78619286_Prionailurus_bengalensis_Pbe53_X'[&Color="Prionailurus_bengalensis"]:0.009363)[&label="0/85"]:3.0E-6)[&label="100/100"]:0.077186)[&label="98.9/85"]:0.041438,('NC_058369.1_48972558-48976935_Felis_catus_Fca126_A2'[&Color="Felis_catus"]:0.238513,'NC_080782.1_147005064-147009437_Neofelis_nebulosa_mNeoNeb1_1'[&Color="Neofelis_nebulosa"]:0.26666)[&label="98.9/95"]:0.063972)[&label="98.2/88"]:0.025788)[&label="77.8/53"]:8.2E-4,((((('NC_058386.1_52062971-52067348_Felis_catus_Fca126_X'[&Color="Felis_catus"]:0.006437,'NC_069389.1_50596946-50601323_Acinonyx_jubatus_Ajub_Pintada_27869175_X'[&Color="Acinonyx_jubatus"]:0.006214)[&label="92.1/100"]:0.001841,'NC_059343.1_52235740-52240117_Leopardus_geoffroyi_Oge1_X'[&Color="Leopardus_geoffroyi"]:0.011939)[&label="89.8/100"]:0.001544,('NC_069389.1_65193890-65198265_Acinonyx_jubatus_Ajub_Pintada_27869175_X'[&Color="Acinonyx_jubatus"]:0.012547,'NC_057361.1_68034228-68038603_Prionailurus_bengalensis_Pbe53_X'[&Color="Prionailurus_bengalensis"]:0.010492)[&label="100/100"]:0.009855)[&label="35.9/88"]:6.13E-4,('NC_080798.1_5549471-5553848_Neofelis_nebulosa_mNeoNeb1_17'[&Color="Neofelis_nebulosa"]:0.011317,'NC_056674.1_5387748-5392125_Panthera_tigris_Pti1_E2'[&Color="Panthera_tigris"]:0.011511)[&label="100/100"]:0.010718)[&label="77.3/89"]:7.85E-4,('NC_056661.1_47177809-47182184_Panthera_tigris_Pti1_A2'[&Color="Panthera_tigris"]:0.015434,('NW_020339223.1_64075331-64079705_Puma_concolor_SC36_Marlon_unplaced_genomic_scaffold'[&Color="Puma_concolor"]:0.01966,'NW_024418388.1_6729-10215_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi"]:0.014844)[&label="49.2/83"]:7.63E-4)[&label="95.9/83"]:0.003265)[&label="75.6/69"]:6.46E-4)[&label="89.1/60"]:0.001701,'NC_056666.1_2145636-2149993_Panthera_tigris_Pti1_B4'[&Color="Panthera_tigris"]:0.026473)[&label="83.8/68"]:0.002579,((((('NC_069390.1_20925710-20930087_Acinonyx_jubatus_Ajub_Pintada_27869175_D1'[&Color="Acinonyx_jubatus"]:0.018486,'NC_080800.1_77533591-77537785_Neofelis_nebulosa_mNeoNeb1_X'[&Color="Neofelis_nebulosa"]:0.013437)[&label="86.6/58"]:0.002081,'NC_056677.1_77034905-77039099_Panthera_tigris_Pti1_X'[&Color="Panthera_tigris"]:0.01176)[&label="60.3/58"]:7.93E-4,'NC_056666.1_33060380-33064756_Panthera_tigris_Pti1_B4'[&Color="Panthera_tigris"]:0.014813)[&label="68.2/55"]:0.001848,'NC_069383.1_107257965-107262341_Acinonyx_jubatus_Ajub_Pintada_27869175_A2'[&Color="Acinonyx_jubatus"]:0.015944)[&label="67.3/38"]:4.78E-4,'NC_058368.1_88728379-88732756_Felis_catus_Fca126_A1'[&Color="Felis_catus"]:0.020068)[&label="69.6/51"]:4.71E-4)[&label="99.4/99"]:0.061814)[&label="69.1/67"]:0.031719,('NC_011800.1_|Human_T-lymphotropic_virus_4_Deltaretrovirus'[&Color="REF"]:0.886851,'NC_015116.1_|Avian_leukemia_virus_alpharetrovirus'[&Color="REF"]:0.898548)[&label="65.1/73"]:0.082927)[&label="100/100"]:0.343904,'NC_001494.1_|Jaagsiekte_sheep_retrovirus_Betaretrovirus'[&Color="REF"]:0.796948)[&label="100/100"]:0.322849,(((((((((((('NC_058380.1_113369-117746_Felis_catus_Fca126_D4'[&Color="Felis_catus"]:0.013412,'NW_020339908.1_160695-164844_Puma_concolor_SC36_Marlon_unplaced_genomic_scaffold'[&Color="Puma_concolor"]:0.014236)[&label="99.6/100"]:0.006833,'NC_044315.2_124374-128571_Lynx_canadensis_LIC74_D4'[&Color="Lynx_canadensis"]:0.012446)[&label="98.8/100"]:0.005006,'NC_080789.1_88903809-88908186_Neofelis_nebulosa_mNeoNeb1_8'[&Color="Neofelis_nebulosa"]:0.019624)[&label="65.6/82"]:7.88E-4,(('NC_057353.1_27405595-27409929_Prionailurus_bengalensis_Pbe53_F2'[&Color="Prionailurus_bengalensis"]:0.036763,'CM066691.1_28155795-28160129_Otocolobus_manul_Tater_F2'[&Color="Otocolobus_manul"]:0.005995)[&label="59.6/99"]:1.9E-4,'NC_058385.1_27463413-27467749_Felis_catus_Fca126_F2'[&Color="Felis_catus"]:0.006653)[&label="100/100"]:0.01274)[&label="64.4/81"]:9.37E-4,'NC_056667.1_179557810-179562185_Panthera_tigris_Pti1_C1'[&Color="Panthera_tigris"]:0.028649)[&label="26/58"]:6.47E-4,'NC_080786.1_120692722-120697099_Neofelis_nebulosa_mNeoNeb1_5'[&Color="Neofelis_nebulosa"]:0.019299)[&label="99.5/90"]:0.004559,(('NC_056674.1_24187287-24191644_Panthera_tigris_Pti1_E2'[&Color="Panthera_tigris"]:0.013221,('NW_024412421.1_412126-416503_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi"]:0.012722,'NC_058382.1_24287348-24291546_Felis_catus_Fca126_E2'[&Color="Felis_catus"]:0.01564)[&label="100/100"]:0.006177)[&label="98.8/100"]:0.004053,'NC_080785.1_79735510-79739834_Neofelis_nebulosa_mNeoNeb1_4'[&Color="Neofelis_nebulosa"]:0.020853)[&label="89.3/100"]:0.001637)[&label="31.3/52"]:0.002046,(('NC_069389.1_81015184-81019542_Acinonyx_jubatus_Ajub_Pintada_27869175_X'[&Color="Acinonyx_jubatus"]:0.00731,'JAQHUJ010000022.1_92480-96838_Otocolobus_manul_Tater_scaffold22'[&Color="Otocolobus_manul"]:0.009706)[&label="100/100"]:0.018734,('NC_059327.1_142668597-142672974_Leopardus_geoffroyi_Oge1_B1'[&Color="Leopardus_geoffroyi"]:0.015023,('NC_057344.1_143356844-143361221_Prionailurus_bengalensis_Pbe53_B1'[&Color="Prionailurus_bengalensis"]:0.007207,'CM066677.1_148444344-148448721_Otocolobus_manul_Tater_B1'[&Color="Otocolobus_manul"]:0.010116)[&label="99.9/100"]:0.006223)[&label="100/100"]:0.019753)[&label="100/99"]:0.020994)[&label="89.3/72"]:0.002213,'NC_080793.1_63947859-63952236_Neofelis_nebulosa_mNeoNeb1_12'[&Color="Neofelis_nebulosa"]:0.0233)[&label="87.8/60"]:0.00119,(((((('NC_058386.1_51979536-51983913_Felis_catus_Fca126_X'[&Color="Felis_catus"]:0.007377,('NC_069389.1_50517065-50521442_Acinonyx_jubatus_Ajub_Pintada_27869175_X'[&Color="Acinonyx_jubatus"]:0.006881,'NW_024420241.1_939258-943635_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi"]:0.006848)[&label="88.9/100"]:0.00143)[&label="93.6/100"]:0.001713,'NC_059343.1_52136841-52141218_Leopardus_geoffroyi_Oge1_X'[&Color="Leopardus_geoffroyi"]:0.007906)[&label="42.7/98"]:9.47E-4,'NW_024418983.1_8815-13190_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi"]:0.017854)[&label="93.1/100"]:0.001723,('NC_080789.1_109582581-109586957_Neofelis_nebulosa_mNeoNeb1_8'[&Color="Neofelis_nebulosa"]:0.020302,'NC_080785.1_122474838-122479213_Neofelis_nebulosa_mNeoNeb1_4'[&Color="Neofelis_nebulosa"]:0.021526)[&label="99.3/100"]:0.005878)[&label="97.1/99"]:0.003053,'NW_024412434.1_32285987-32290362_Puma_yagouaroundi_ecotype_Mexico_unplaced_genomic_scaffold'[&Color="Puma_yagouaroundi"]:0.023368)[&label="75.8/96"]:6.24E-4,((((((('NC_080782.1_136266572-136270949_Neofelis_nebulosa_mNeoNeb1_1'[&Color="Neofelis_nebulosa"]:0.017306,('NC_080785.1_65312781-65317154_Neofelis_nebulosa_mNeoNeb1_4'[&Color="Neofelis_nebulosa"]:0.02249,'JACGTZ010002067.1_38490-42635_Caracal_caracal_Chip_ID_208007098900738_scaffold2066'[&Color="Caracal_caracal"]:0.014952)[&label="90/100"]:0.002707)[&label="67.1/23"]:8.62E-4,('CM066682.1_68796036-68800413_Otocolobus_manul_Tater_C2'[&Color="Otocolobus_manul"]:0.138737,'JACGTZ010001576.1_201797-206174_Caracal_caracal_Chip_ID_208007098900738_scaffold1575'[&Color="Caracal_caracal"]:0.128767)[&label="100/100"]:0.051868)[&label="83.2/17"]:0.0017,((((('CM066685.1_19171012-19175141_Otocolobus_manul_Tater_D3'[&Color="Otocolobus_manul"]:0.010247,'NC_058379.1_18942646-18946983_Felis_catus_Fca126_D3'[&Color="Felis_catus"]:0.010566)[&label="88.7/99"]:0.003371,'NC_069392.1_18664462-18668839_Acinonyx_jubatus_Ajub_Pintada_27869175_D3'[&Color="Acinonyx_jubatus"]:0.014601)[&label="39.8/100"]:3.53E-4,'NC_059339.1_19041101-19045299_Leopardus_geoffroyi_Oge1_D3'[&Color="Leopardus_geoffroyi"]:0.01321)[&label="100/100"]:0.006463,('NC_056676.1_33890658-33895035_Panthera_tigris_Pti1_F2'[&Color="Panthera_tigris"]:0.009227,'NC_080795.1_33874363-33878740_Neofelis_nebulosa_mNeoNeb1_14'[&Color="Neofelis_nebulosa"]:0.008431)[&label="100/100"]:0.009378)[&label="29.5/86"]:7.72E-4,'NC_056674.1_47097300-47101675_Panthera_tigris_Pti1_E2'[&Color="Panthera_tigris"]:0.016985)[&label="93/88"]:0.001589)[&label="92/20"]:0.001109,(('NC_080786.1_121228514-121232711_Neofelis_nebulosa_mNeoNeb1_5'[&Color="Neofelis_nebulosa"]:0.020698,('NC_080790.1_88187132-88191488_Neofelis_nebulosa_mNeoNeb1_9'[&Color="Neofelis_nebulosa"]:0.025004,'NC_056663.1_37073299-37077675_Panthera_tigris_Pti1_B1'[&Color="Panthera_tigris"]:0.025181)[&label="78.7/99"]:0.001742)[&label="99.7/100"]:0.005324,'NC_080785.1_121871194-121875565_Neofelis_nebulosa_mNeoNeb1_4'[&Color="Neofelis_nebulosa"]:0.014997)[&label="85.3/88"]:9.19E-4)[&label="0/14"]:2.0E-6,'NC_056660.1_93068109-93072486_Panthera_tigris_Pti1_A1'[&Color="Panthera_tigris"]:0.018883)[&label="100/100"]:0.049439,'NC_080783.1_114885669-114889797_Neofelis_nebulosa_mNeoNeb1_2'[&Color="Neofelis_nebulosa"]:0.28185)[&label="73.1/94"]:0.030868,'NC_059343.1_79435017-79439394_Leopardus_geoffroyi_Oge1_X'[&Color="Leopardus_geoffroyi"]:0.103651)[&label="100/100"]:0.055859)[&label="96.5/95"]:0.003059)[&label="74.6/56"]:4.38E-4,(((('NC_069385.1_81693700-81698077_Acinonyx_jubatus_Ajub_Pintada_27869175_B2'[&Color="Acinonyx_jubatus"]:3.0E-6,'NW_020339445.1_81546416-81550789_Puma_concolor_SC36_Marlon_unplaced_genomic_scaffold'[&Color="Puma_concolor"]:0.159382)[&label="100/100"]:0.188412,'NC_056667.1_106240950-106245256_Panthera_tigris_Pti1_C1'[&Color="Panthera_tigris"]:0.213835)[&label="82.6/99"]:0.045472,(((('CM066685.1_7704989-7709366_Otocolobus_manul_Tater_D3'[&Color="Otocolobus_manul"]:0.00915,'NC_057356.1_7647204-7651581_Prionailurus_bengalensis_Pbe53_D3'[&Color="Prionailurus_bengalensis"]:0.008108)[&label="96.5/100"]:0.002532,'NC_069392.1_7561092-7565469_Acinonyx_jubatus_Ajub_Pintada_27869175_D3'[&Color="Acinonyx_jubatus"]:0.010107)[&label="87.7/100"]:0.001665,'NC_059339.1_7751949-7756321_Leopardus_geoffroyi_Oge1_D3'[&Color="Leopardus_geoffroyi"]:0.011626)[&label="94.7/100"]:0.004671,'NC_056671.1_7550021-7554396_Panthera_tigris_Pti1_D3'[&Color="Panthera_tigris"]:0.015056)[&label="100/100"]:0.15544)[&label="100/100"]:0.039294,'NC_056676.1_27549680-27554057_Panthera_tigris_Pti1_F2'[&Color="Panthera_tigris"]:0.071919)[&label="99.9/100"]:0.016126)[&label="0/49"]:2.06E-4,('NC_080786.1_55223925-55228302_Neofelis_nebulosa_mNeoNeb1_5'[&Color="Neofelis_nebulosa"]:0.01218,'NC_080783.1_114881446-114885823_Neofelis_nebulosa_mNeoNeb1_2'[&Color="Neofelis_nebulosa"]:0.010818)[&label="73.4/96"]:0.001624)[&label="99.9/100"]:0.095075)[&label="95.6/99"]:0.050024,('NC_001867.1_|Walleye_dermal_sarcoma_virus'[&Color="REF"]:0.825662,('NC_039242.1_|Feline_foamy_virus_Spumaretrovirinae'[&Color="REF"]:0.827408,'NC_001482.1_|Feline_immunodeficiency_virus_Lentivirus'[&Color="REF"]:0.877042)[&label="49.8/98"]:0.078378)[&label="99.7/100"]:0.117255)[&label="100/100"]:0.189844,('NC_058369.1_491349-495729_Felis_catus_Fca126_A2'[&Color="Felis_catus"]:0.051359,'NC_009889.1_|RD114_retrovirus'[&Color="REF"]:0.149709)[&label="100/100"]:0.328498)[&label="39/90"]:0.062516,('NC_001885.3_|Gibbon_ape_leukemia_virus'[&Color="REF"]:0.110906,'NC_039228.1_|Koala_retrovirus'[&Color="REF"]:0.152655)[&label="100/100"]:0.290743)[&label="100/100"]:0.128019,('NC_001362.1_|Friend_murine_leukemia_virus'[&Color="REF"]:0.071633,('NC_001501.1_|Moloney_murine_leukemia_virus'[&Color="REF"]:0.018693,'NC_001502.1_|Moloney_murine_sarcoma_virus'[&Color="REF"]:0.282666)[&label="99.3/100"]:0.056024)[&label="100/100"]:0.2095)[&label="100/100",!hilight={9,0.3816771625000004,#d2a1c8}]:0.227227,((('NC_001940.1_|Feline_leukemia_virus'[&Color="REF"]:0.035208,('MH116005.1_|Feline_leukemia_virus_Fca2018'[&Color="REF"]:0.00815,('MF681664.1_|Feline_leukemia_virus_Fca2011'[&Color="REF"]:0.009792,('MF681665.1_|Feline_leukemia_virus_Pco2010'[&Color="REF"]:3.24E-4,'MF681666.1_|Feline_leukemia_virus_Pco2012'[&Color="REF"]:3.25E-4)[&label="100/100"]:0.007947)[&label="99.9/100"]:0.005618)[&label="100/100"]:0.011536)[&label="98.3/98"]:0.007436,'OR682571.1_|Feline_leukemia_virus_Lynx2020'[&Color="REF"]:0.027072)[&label="100/98"]:0.014349,'LC765227.1_|Feline_leukemia_virus'[&Color="REF"]:0.028773)[&label="99.2/98"]:0.026399)[&label="99.9/100"]:0.025996,'NC_058372.1_3163251-3170882_Felis_catus_Fca126_B2'[&Color="Felis_catus"]:0.017031);
+end;
+
+begin figtree;
+	set appearance.backgroundColorAttribute="Default";
+	set appearance.backgroundColour=#ffffff;
+	set appearance.branchColorAttribute="User selection";
+	set appearance.branchColorGradient=false;
+	set appearance.branchLineWidth=1.0;
+	set appearance.branchMinLineWidth=0.0;
+	set appearance.branchWidthAttribute="Fixed";
+	set appearance.foregroundColour=#000000;
+	set appearance.hilightingGradient=false;
+	set appearance.selectionColour=#2d3680;
+	set branchLabels.colorAttribute="User selection";
+	set branchLabels.displayAttribute="Branch times";
+	set branchLabels.fontName="aakar";
+	set branchLabels.fontSize=8;
+	set branchLabels.fontStyle=0;
+	set branchLabels.isShown=false;
+	set branchLabels.significantDigits=4;
+	set layout.expansion=85;
+	set layout.layoutType="POLAR";
+	set layout.zoom=191;
+	set legend.attribute="Color";
+	set legend.fontSize=14.0;
+	set legend.isShown=true;
+	set legend.significantDigits=4;
+	set nodeBars.barWidth=4.0;
+	set nodeBars.displayAttribute=null;
+	set nodeBars.isShown=false;
+	set nodeLabels.colorAttribute="User selection";
+	set nodeLabels.displayAttribute="label";
+	set nodeLabels.fontName="DejaVu Sans Light";
+	set nodeLabels.fontSize=12;
+	set nodeLabels.fontStyle=0;
+	set nodeLabels.isShown=true;
+	set nodeLabels.significantDigits=4;
+	set nodeShapeExternal.colourAttribute="User selection";
+	set nodeShapeExternal.isShown=false;
+	set nodeShapeExternal.minSize=10.0;
+	set nodeShapeExternal.scaleType=Width;
+	set nodeShapeExternal.shapeType=Circle;
+	set nodeShapeExternal.size=4.0;
+	set nodeShapeExternal.sizeAttribute="Fixed";
+	set nodeShapeInternal.colourAttribute="User selection";
+	set nodeShapeInternal.isShown=false;
+	set nodeShapeInternal.minSize=10.0;
+	set nodeShapeInternal.scaleType=Width;
+	set nodeShapeInternal.shapeType=Circle;
+	set nodeShapeInternal.size=4.0;
+	set nodeShapeInternal.sizeAttribute="Fixed";
+	set polarLayout.alignTipLabels=true;
+	set polarLayout.angularRange=16364;
+	set polarLayout.rootAngle=0;
+	set polarLayout.rootLength=0;
+	set polarLayout.showRoot=false;
+	set radialLayout.spread=10.0;
+	set rectilinearLayout.alignTipLabels=true;
+	set rectilinearLayout.curvature=0;
+	set rectilinearLayout.rootLength=100;
+	set scale.offsetAge=0.0;
+	set scale.rootAge=1.0;
+	set scale.scaleFactor=1.0;
+	set scale.scaleRoot=false;
+	set scaleAxis.automaticScale=true;
+	set scaleAxis.fontSize=8.0;
+	set scaleAxis.isShown=false;
+	set scaleAxis.lineWidth=1.0;
+	set scaleAxis.majorTicks=1.0;
+	set scaleAxis.minorTicks=0.5;
+	set scaleAxis.origin=0.0;
+	set scaleAxis.reverseAxis=false;
+	set scaleAxis.showGrid=true;
+	set scaleBar.automaticScale=true;
+	set scaleBar.fontSize=10.0;
+	set scaleBar.isShown=true;
+	set scaleBar.lineWidth=1.0;
+	set scaleBar.scaleRange=0.0;
+	set tipLabels.colorAttribute="Color";
+	set tipLabels.displayAttribute="Species";
+	set tipLabels.fontName="DejaVu Sans";
+	set tipLabels.fontSize=14;
+	set tipLabels.fontStyle=0;
+	set tipLabels.isShown=true;
+	set tipLabels.significantDigits=4;
+	set trees.order=true;
+	set trees.orderType="decreasing";
+	set trees.rooting=true;
+	set trees.rootingType="Midpoint";
+	set trees.transform=false;
+	set trees.transformType="equal";
+end;
+

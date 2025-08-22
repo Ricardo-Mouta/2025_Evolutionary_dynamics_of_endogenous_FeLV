@@ -1,0 +1,179 @@
+#NEXUS
+begin taxa;
+	dimensions ntax=76;
+	taxlabels
+	'CM000698.1_TGAC_Fca_v17'
+	'CM001381.3_GTTC_Fca_9.2'
+	'CM001382.3_ATGG_Fca_9.2'
+	'CM028201.1_GTTC_Fca_Pb1.1'
+	'CM028202.1_ATGG_Fca_Pb1.1'
+	'CM028203.1_GTTT_Fca_Pb1.1'
+	'CM028204.1_CTCT_Fca_Pb1.1'
+	'CM028204.1_GGAG_Fca_Pb1.1'
+	'CM028204.1_TGAC_Fca_Pb1.1'
+	'CM028205.1_AGCC_Fca_Pb1.1'
+	'CM028207.1_AAAC_Fca_Pb1.1'
+	'CM028209.1_ATAG_Fca_Pb1.1'
+	'CM028210.1_ATAC_Fca_Pb1.1'
+	'CM028214.1_TGTT_Fca_Pb1.1'
+	'CM034416.1_ACTT_Fchv1.0'
+	'CM034416.1_GTTT_Fchv1.0'
+	'CM034417.1_CTGT_Fchv1.0'
+	'CM034418.1_AAAG_Fchv1.0'
+	'CM034418.1_ATAC_Fchv1.0'
+	'CM034418.1_CTGT_Fchv1.0'
+	'CM034418.1_GGTG_Fchv1.0'
+	'CM034418.1_TTTT_Fchv1.0'
+	'CM034419.1_ATCA_Fchv1.0'
+	'CM034419.1_CTGG_Fchv1.0'
+	'CM034421.1_ATCT_Fchv1.0'
+	'CM034421.1_CTCT_Fchv1.0'
+	'CM034422.1_AGAT_Fchv1.0'
+	'CM034423.1_CCAG1_Fchv1.0'
+	'CM034423.1_CCAG2_Fchv1.0'
+	'CM034423.1_GCGA_Fchv1.0'
+	'CM034423.1_TTGG_Fchv1.0'
+	'CM034424.1_CCAT_Fchv1.0'
+	'CM034425.1_AAAG_Fchv1.0'
+	'CM034425.1_ACCT_Fchv1.0'
+	'CM034429.1_ATAT_Fchv1.0'
+	'CM034429.1_CAGG_Fchv1.0'
+	'CM034429.1_GAAT_Fchv1.0'
+	'CM034433.1_ACGT_Fchv1.0'
+	'CM034433.1_ATTC_Fchv1.0'
+	'CM063687.1_CAGG_FniSNNU'
+	'CM063687.1_CCAG_FniSNNU'
+	'CM063688.1_ATAA_FniSNNU'
+	'CM063691.1_GCTC_FniSNNU'
+	'CM063693.1_AGGT_FniSNNU'
+	'CM063694.1_CACT_FniSNNU'
+	'CM063694.1_CTAC_FniSNNU'
+	'CM063700.1_CTCT_FniSNNU'
+	'CM063701.1_GGTG_FniSNNU'
+	'CM063704.1_CTGT_FniSNNU'
+	'JAGKTF010000021.1_TCCT'
+	'LC765227.1_|Feline_leukemia_virus'
+	'MF681664.1_|Feline_leukemia_virus_Fca2011'
+	'MF681665.1_|Feline_leukemia_virus_Pco2010'
+	'MF681666.1_|Feline_leukemia_virus_Pco2012'
+	'MH116005.1_|Feline_leukemia_virus_Fca2018'
+	'NC_001362.1_|Friend_murine_leukemia_virus'
+	'NC_001482.1_|Feline_immunodeficiency_virus_Lentivirus'
+	'NC_001494.1_|Jaagsiekte_sheep_retrovirus_Betaretrovirus'
+	'NC_001501.1_|Moloney_murine_leukemia_virus'
+	'NC_001502.1_|Moloney_murine_sarcoma_virus'
+	'NC_001867.1_|Walleye_dermal_sarcoma_virus'
+	'NC_001885.3_|Gibbon_ape_leukemia_virus'
+	'NC_001940.1_|Feline_leukemia_virus'
+	NC_001940_Feline_Leukemia_Virus_complete_genome
+	'NC_009889.1_|RD114_retrovirus'
+	'NC_011800.1_|Human_T-lymphotropic_virus_4_Deltaretrovirus'
+	'NC_015116.1_|Avian_leukemia_virus_alpharetrovirus'
+	'NC_039228.1_|Koala_retrovirus'
+	'NC_039242.1_|Feline_foamy_virus_Spumaretrovirinae'
+	'NC_058371.1_GTTC_Fca126'
+	'NC_058371.1_GTTT_Fca126'
+	'NC_058372.1_ACAG_Fca126'
+	'NC_058372.1_ATGG_Fca126'
+	'NC_058374.1_CTGT_Fca126'
+	'NC_058374.1_GGAG_Fca126'
+	'OR682571.1_|Feline_leukemia_virus_Lynx2020'
+;
+end;
+
+begin trees;
+	tree tree_1 = [&R] (NC_001940_Feline_Leukemia_Virus_complete_genome:1.0E-6,(((((((((((((((('CM028204.1_GGAG_Fca_Pb1.1':1.0E-6,'NC_058374.1_GGAG_Fca126':1.0E-6)[&label="74.2/98"]:7.28E-4,((((((('CM034429.1_CAGG_Fchv1.0':0.0,'CM034423.1_CCAG1_Fchv1.0':0.0):0.0,'CM034417.1_CTGT_Fchv1.0':0.0):0.0,'JAGKTF010000021.1_TCCT':0.0):0.0,'CM034418.1_AAAG_Fchv1.0':0.0):1.0E-6,'CM034422.1_AGAT_Fchv1.0':1.0E-6)[&label="0/71"]:1.0E-6,((('CM034421.1_CTCT_Fchv1.0':1.0E-6,('CM034419.1_CTGG_Fchv1.0':1.0E-6,'CM034419.1_ATCA_Fchv1.0':1.0E-6)[&label="0/61"]:1.0E-6)[&label="0/91"]:1.0E-6,((('CM034423.1_CCAG2_Fchv1.0':1.0E-6,('CM034416.1_GTTT_Fchv1.0':1.0E-6,('CM034423.1_GCGA_Fchv1.0':1.0E-6,(('CM034418.1_ATAC_Fchv1.0':1.0E-6,('CM034429.1_ATAT_Fchv1.0':0.001249,((('CM028209.1_ATAG_Fca_Pb1.1':1.0E-6,'CM028205.1_AGCC_Fca_Pb1.1':1.0E-6)[&label="0/62"]:1.0E-6,'CM028207.1_AAAC_Fca_Pb1.1':0.001261)[&label="0/39"]:1.0E-6,'NC_058371.1_GTTT_Fca126':0.001243)[&label="98.2/100"]:0.013581)[&label="0/60"]:1.0E-6)[&label="0/9"]:1.0E-6,'CM034418.1_TTTT_Fchv1.0':1.0E-6)[&label="0/11"]:1.0E-6)[&label="0/12"]:1.0E-6)[&label="0/6"]:1.0E-6)[&label="0/3"]:1.0E-6,'CM034423.1_TTGG_Fchv1.0':1.0E-6)[&label="0/8"]:1.0E-6,'CM034416.1_ACTT_Fchv1.0':1.0E-6)[&label="96.7/29"]:0.007812)[&label="38.9/56"]:0.002269,'CM034418.1_GGTG_Fchv1.0':1.0E-6)[&label="0/55"]:1.0E-6)[&label="0/37"]:1.0E-6,'CM034433.1_ACGT_Fchv1.0':7.29E-4)[&label="86.5/66"]:7.29E-4)[&label="0/19"]:1.0E-6,'CM028203.1_GTTT_Fca_Pb1.1':1.0E-6)[&label="0/10"]:1.0E-6,'CM034425.1_AAAG_Fchv1.0':1.0E-6)[&label="0/2"]:1.0E-6,((('CM034418.1_CTGT_Fchv1.0':0.0,'CM034421.1_ATCT_Fchv1.0':0.0):0.0,'CM034433.1_ATTC_Fchv1.0':0.0):0.0,'CM034429.1_GAAT_Fchv1.0':0.0):1.0E-6)[&label="0/9"]:1.0E-6,(('NC_058372.1_ACAG_Fca126':1.0E-6,'CM034424.1_CCAT_Fchv1.0':7.59E-4)[&label="88.2/82"]:7.28E-4,'CM028210.1_ATAC_Fca_Pb1.1':0.001459)[&label="0/6"]:1.0E-6)[&label="0/1"]:1.0E-6,'CM034425.1_ACCT_Fchv1.0':7.29E-4)[&label="0/11"]:1.0E-6,'NC_058374.1_CTGT_Fca126':0.003651)[&label="77.3/74"]:7.28E-4,'CM028204.1_CTCT_Fca_Pb1.1':0.002193)[&label="87.1/78"]:0.001462,'CM028214.1_TGTT_Fca_Pb1.1':0.002194)[&label="90.2/84"]:0.002605,(('CM063700.1_CTCT_FniSNNU':0.005115,('CM063704.1_CTGT_FniSNNU':1.0E-6,'CM063687.1_CAGG_FniSNNU':0.004408)[&label="94.9/100"]:0.002951)[&label="89/89"]:0.001767,(((('CM063691.1_GCTC_FniSNNU':0.002187,('CM063687.1_CCAG_FniSNNU':7.32E-4,'CM063701.1_GGTG_FniSNNU':0.002189)[&label="8.8/67"]:7.28E-4)[&label="0/93"]:1.0E-6,'CM063693.1_AGGT_FniSNNU':0.00292)[&label="85.5/100"]:7.29E-4,'CM063694.1_CACT_FniSNNU':1.0E-6)[&label="0/60"]:1.0E-6,'CM063694.1_CTAC_FniSNNU':0.004388)[&label="99.8/100"]:0.00706)[&label="26.8/63"]:7.21E-4)[&label="95.7/95"]:0.006191,((('CM001382.3_ATGG_Fca_9.2':7.29E-4,('CM028202.1_ATGG_Fca_Pb1.1':0.001462,'NC_058372.1_ATGG_Fca126':0.002924)[&label="75.9/99"]:7.31E-4)[&label="91.4/99"]:0.002462,('CM028204.1_TGAC_Fca_Pb1.1':0.005122,((('CM001381.3_GTTC_Fca_9.2':0.009005,'CM028201.1_GTTC_Fca_Pb1.1':1.0E-6)[&label="96.7/100"]:0.003691,'CM000698.1_TGAC_Fca_v17':1.0E-6)[&label="85.5/98"]:7.29E-4,'NC_058371.1_GTTC_Fca126':7.36E-4)[&label="0/59"]:1.0E-6)[&label="99.8/100"]:0.007837)[&label="8.3/75"]:0.001003,'CM063688.1_ATAA_FniSNNU':0.007539)[&label="99.4/100"]:0.010492)[&label="91.9/96"]:0.016172,(('NC_001867.1_|Walleye_dermal_sarcoma_virus':1.038507,(('NC_039242.1_|Feline_foamy_virus_Spumaretrovirinae':0.620679,'NC_001482.1_|Feline_immunodeficiency_virus_Lentivirus':0.466799)[&label="100/100"]:0.810518,'NC_015116.1_|Avian_leukemia_virus_alpharetrovirus':1.094014)[&label="95.9/91"]:0.302899)[&label="35/58"]:0.159025,(('NC_001362.1_|Friend_murine_leukemia_virus':0.075639,('NC_001501.1_|Moloney_murine_leukemia_virus':0.005948,'NC_001502.1_|Moloney_murine_sarcoma_virus':0.013177)[&label="100/100"]:0.102763)[&label="100/100"]:0.247648,((('NC_001885.3_|Gibbon_ape_leukemia_virus':0.109675,'NC_039228.1_|Koala_retrovirus':0.096678)[&label="100/100"]:0.28559,'NC_009889.1_|RD114_retrovirus':0.353864)[&label="98.9/99"]:0.105697,('NC_001494.1_|Jaagsiekte_sheep_retrovirus_Betaretrovirus':1.302712,'NC_011800.1_|Human_T-lymphotropic_virus_4_Deltaretrovirus':1.030565)[&label="75.6/82"]:0.122152)[&label="44.8/62"]:0.020589)[&label="79.9/51"]:0.069628)[&label="99.6/100"]:0.136644)[&label="83.4/94"]:0.022632,'LC765227.1_|Feline_leukemia_virus':0.039115)[&label="100/100"]:0.022098,'OR682571.1_|Feline_leukemia_virus_Lynx2020':0.025058)[&label="90.5/99"]:0.005883,('MH116005.1_|Feline_leukemia_virus_Fca2018':0.001529,('MF681664.1_|Feline_leukemia_virus_Fca2011':0.001487,('MF681665.1_|Feline_leukemia_virus_Pco2010':7.35E-4,'MF681666.1_|Feline_leukemia_virus_Pco2012':0.001489)[&label="100/100"]:0.010476)[&label="74.2/92"]:0.002224)[&label="99.9/100"]:0.014366)[&label="100/100"]:0.025048,'NC_001940.1_|Feline_leukemia_virus':1.0E-6);
+	tree tree_2 = [&R] ((((((((((((('CM028204.1_GGAG_Fca_Pb1.1':1.0E-6,'NC_058374.1_GGAG_Fca126':1.0E-6)[&label="74.2/98"]:7.28E-4,((((((('CM034429.1_CAGG_Fchv1.0':0.0,'CM034423.1_CCAG1_Fchv1.0':0.0):0.0,'CM034417.1_CTGT_Fchv1.0':0.0):0.0,'JAGKTF010000021.1_TCCT':0.0):0.0,'CM034418.1_AAAG_Fchv1.0':0.0):1.0E-6,'CM034422.1_AGAT_Fchv1.0':1.0E-6)[&label="0/71"]:1.0E-6,((('CM034421.1_CTCT_Fchv1.0':1.0E-6,('CM034419.1_CTGG_Fchv1.0':1.0E-6,'CM034419.1_ATCA_Fchv1.0':1.0E-6)[&label="0/61"]:1.0E-6)[&label="0/91"]:1.0E-6,((('CM034423.1_CCAG2_Fchv1.0':1.0E-6,('CM034416.1_GTTT_Fchv1.0':1.0E-6,('CM034423.1_GCGA_Fchv1.0':1.0E-6,(('CM034418.1_ATAC_Fchv1.0':1.0E-6,('CM034429.1_ATAT_Fchv1.0':0.001249,((('CM028209.1_ATAG_Fca_Pb1.1':1.0E-6,'CM028205.1_AGCC_Fca_Pb1.1':1.0E-6)[&label="0/62"]:1.0E-6,'CM028207.1_AAAC_Fca_Pb1.1':0.001261)[&label="0/39"]:1.0E-6,'NC_058371.1_GTTT_Fca126':0.001243)[&label="98.2/100"]:0.013581)[&label="0/60"]:1.0E-6)[&label="0/9"]:1.0E-6,'CM034418.1_TTTT_Fchv1.0':1.0E-6)[&label="0/11"]:1.0E-6)[&label="0/12"]:1.0E-6)[&label="0/6"]:1.0E-6)[&label="0/3"]:1.0E-6,'CM034423.1_TTGG_Fchv1.0':1.0E-6)[&label="0/8"]:1.0E-6,'CM034416.1_ACTT_Fchv1.0':1.0E-6)[&label="96.7/29"]:0.007812)[&label="38.9/56"]:0.002269,'CM034418.1_GGTG_Fchv1.0':1.0E-6)[&label="0/55"]:1.0E-6)[&label="0/37"]:1.0E-6,'CM034433.1_ACGT_Fchv1.0':7.29E-4)[&label="86.5/66"]:7.29E-4)[&label="0/19"]:1.0E-6,'CM028203.1_GTTT_Fca_Pb1.1':1.0E-6)[&label="0/10"]:1.0E-6,'CM034425.1_AAAG_Fchv1.0':1.0E-6)[&label="0/2"]:1.0E-6,((('CM034418.1_CTGT_Fchv1.0':0.0,'CM034421.1_ATCT_Fchv1.0':0.0):0.0,'CM034433.1_ATTC_Fchv1.0':0.0):0.0,'CM034429.1_GAAT_Fchv1.0':0.0):1.0E-6)[&label="0/9"]:1.0E-6,(('NC_058372.1_ACAG_Fca126':1.0E-6,'CM034424.1_CCAT_Fchv1.0':7.59E-4)[&label="88.2/82"]:7.28E-4,'CM028210.1_ATAC_Fca_Pb1.1':0.001459)[&label="0/6"]:1.0E-6)[&label="0/1"]:1.0E-6,'CM034425.1_ACCT_Fchv1.0':7.29E-4)[&label="0/11"]:1.0E-6,'NC_058374.1_CTGT_Fca126':0.003651)[&label="77.3/74"]:7.28E-4,'CM028204.1_CTCT_Fca_Pb1.1':0.002193)[&label="87.1/78"]:0.001462,'CM028214.1_TGTT_Fca_Pb1.1':0.002194)[&label="90.2/84"]:0.002605,(('CM063700.1_CTCT_FniSNNU':0.005115,('CM063704.1_CTGT_FniSNNU':1.0E-6,'CM063687.1_CAGG_FniSNNU':0.004408)[&label="94.9/100"]:0.002951)[&label="89/89"]:0.001767,(((('CM063691.1_GCTC_FniSNNU':0.002187,('CM063687.1_CCAG_FniSNNU':7.32E-4,'CM063701.1_GGTG_FniSNNU':0.002189)[&label="8.8/67"]:7.28E-4)[&label="0/93"]:1.0E-6,'CM063693.1_AGGT_FniSNNU':0.00292)[&label="85.5/100"]:7.29E-4,'CM063694.1_CACT_FniSNNU':1.0E-6)[&label="0/60"]:1.0E-6,'CM063694.1_CTAC_FniSNNU':0.004388)[&label="99.8/100"]:0.00706)[&label="26.8/63"]:7.21E-4)[&label="95.7/95"]:0.006191,((('CM001382.3_ATGG_Fca_9.2':7.29E-4,('CM028202.1_ATGG_Fca_Pb1.1':0.001462,'NC_058372.1_ATGG_Fca126':0.002924)[&label="75.9/99"]:7.31E-4)[&label="91.4/99"]:0.002462,('CM028204.1_TGAC_Fca_Pb1.1':0.005122,((('CM001381.3_GTTC_Fca_9.2':0.009005,'CM028201.1_GTTC_Fca_Pb1.1':1.0E-6)[&label="96.7/100"]:0.003691,'CM000698.1_TGAC_Fca_v17':1.0E-6)[&label="85.5/98"]:7.29E-4,'NC_058371.1_GTTC_Fca126':7.36E-4)[&label="0/59"]:1.0E-6)[&label="99.8/100"]:0.007837)[&label="8.3/75"]:0.001003,'CM063688.1_ATAA_FniSNNU':0.007539)[&label="99.4/100"]:0.010492)[&label="91.9/96"]:0.016172,('LC765227.1_|Feline_leukemia_virus':0.039115,('OR682571.1_|Feline_leukemia_virus_Lynx2020':0.025058,(('MH116005.1_|Feline_leukemia_virus_Fca2018':0.001529,('MF681664.1_|Feline_leukemia_virus_Fca2011':0.001487,('MF681665.1_|Feline_leukemia_virus_Pco2010':7.35E-4,'MF681666.1_|Feline_leukemia_virus_Pco2012':0.001489)[&label="100/100"]:0.010476)[&label="74.2/92"]:0.002224)[&label="99.9/100"]:0.014366,(NC_001940_Feline_Leukemia_Virus_complete_genome:1.0E-6,'NC_001940.1_|Feline_leukemia_virus':1.0E-6)[&label="100/100"]:0.025048)[&label="90.5/99"]:0.005883)[&label="100/100"]:0.022098)[&label="83.4/94",!collapse={"collapsed",0.0},!name="Exogenous_FeLV"]:0.022632)[&label="99.6/100"];
+end;
+
+begin figtree;
+	set appearance.backgroundColorAttribute="Default";
+	set appearance.backgroundColour=#ffffff;
+	set appearance.branchColorAttribute="User selection";
+	set appearance.branchColorGradient=false;
+	set appearance.branchLineWidth=1.0;
+	set appearance.branchMinLineWidth=0.0;
+	set appearance.branchWidthAttribute="Fixed";
+	set appearance.foregroundColour=#000000;
+	set appearance.hilightingGradient=false;
+	set appearance.selectionColour=#2d3680;
+	set branchLabels.colorAttribute="User selection";
+	set branchLabels.displayAttribute="Branch times";
+	set branchLabels.fontName="sansserif";
+	set branchLabels.fontSize=8;
+	set branchLabels.fontStyle=0;
+	set branchLabels.isShown=false;
+	set branchLabels.significantDigits=4;
+	set layout.expansion=0;
+	set layout.layoutType="RECTILINEAR";
+	set layout.zoom=0;
+	set legend.attribute="label";
+	set legend.fontSize=10.0;
+	set legend.isShown=false;
+	set legend.significantDigits=4;
+	set nodeBars.barWidth=4.0;
+	set nodeBars.displayAttribute=null;
+	set nodeBars.isShown=false;
+	set nodeLabels.colorAttribute="User selection";
+	set nodeLabels.displayAttribute="label";
+	set nodeLabels.fontName="sansserif";
+	set nodeLabels.fontSize=12;
+	set nodeLabels.fontStyle=0;
+	set nodeLabels.isShown=true;
+	set nodeLabels.significantDigits=4;
+	set nodeShapeExternal.colourAttribute="User selection";
+	set nodeShapeExternal.isShown=false;
+	set nodeShapeExternal.minSize=10.0;
+	set nodeShapeExternal.scaleType=Width;
+	set nodeShapeExternal.shapeType=Circle;
+	set nodeShapeExternal.size=4.0;
+	set nodeShapeExternal.sizeAttribute="Fixed";
+	set nodeShapeInternal.colourAttribute="User selection";
+	set nodeShapeInternal.isShown=false;
+	set nodeShapeInternal.minSize=10.0;
+	set nodeShapeInternal.scaleType=Width;
+	set nodeShapeInternal.shapeType=Circle;
+	set nodeShapeInternal.size=4.0;
+	set nodeShapeInternal.sizeAttribute="Fixed";
+	set polarLayout.alignTipLabels=false;
+	set polarLayout.angularRange=0;
+	set polarLayout.rootAngle=0;
+	set polarLayout.rootLength=100;
+	set polarLayout.showRoot=true;
+	set radialLayout.spread=0.0;
+	set rectilinearLayout.alignTipLabels=false;
+	set rectilinearLayout.curvature=0;
+	set rectilinearLayout.rootLength=100;
+	set scale.offsetAge=0.0;
+	set scale.rootAge=1.0;
+	set scale.scaleFactor=1.0;
+	set scale.scaleRoot=false;
+	set scaleAxis.automaticScale=true;
+	set scaleAxis.fontSize=8.0;
+	set scaleAxis.isShown=false;
+	set scaleAxis.lineWidth=1.0;
+	set scaleAxis.majorTicks=1.0;
+	set scaleAxis.minorTicks=0.5;
+	set scaleAxis.origin=0.0;
+	set scaleAxis.reverseAxis=false;
+	set scaleAxis.showGrid=true;
+	set scaleBar.automaticScale=true;
+	set scaleBar.fontSize=10.0;
+	set scaleBar.isShown=true;
+	set scaleBar.lineWidth=1.0;
+	set scaleBar.scaleRange=0.0;
+	set tipLabels.colorAttribute="User selection";
+	set tipLabels.displayAttribute="Names";
+	set tipLabels.fontName="sansserif";
+	set tipLabels.fontSize=14;
+	set tipLabels.fontStyle=0;
+	set tipLabels.isShown=true;
+	set tipLabels.significantDigits=4;
+	set trees.order=true;
+	set trees.orderType="decreasing";
+	set trees.rooting=false;
+	set trees.rootingType="User Selection";
+	set trees.transform=false;
+	set trees.transformType="cladogram";
+end;
+
